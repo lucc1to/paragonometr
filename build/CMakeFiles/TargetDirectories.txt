@@ -1,0 +1,3 @@
+/home/lmusial/programming/VSC/Moje/paragon/build/CMakeFiles/paragonometr.dir
+/home/lmusial/programming/VSC/Moje/paragon/build/CMakeFiles/edit_cache.dir
+/home/lmusial/programming/VSC/Moje/paragon/build/CMakeFiles/rebuild_cache.dir
