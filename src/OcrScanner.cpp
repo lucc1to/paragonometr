@@ -10,6 +10,7 @@ std::string OcrScanner::scanReceipt(const std::string &imagePath) const
     if (api->Init(NULL, "pol"))
     {
         std::cout << "Nie udalo sie zainicjalizowac jezyka polskiego.\n";
+        delete api;
         return "";
     }
 
@@ -18,6 +19,7 @@ std::string OcrScanner::scanReceipt(const std::string &imagePath) const
     {
         std::cout << "Nie mozna otworzyc pliku zdjecia\n ";
         api->End();
+        delete api;
         return "";
     }
 
@@ -30,6 +32,7 @@ std::string OcrScanner::scanReceipt(const std::string &imagePath) const
         delete[] outText;
     }
     api->End();
+    delete api;
     pixDestroy(&image);
 
     return result;
