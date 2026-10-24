@@ -1,8 +1,0 @@
-NAPOJE woda sok nektar cola pepsi fanta sprite mirinda piwo wino kawa herbata energetyk monster mleko kefir lemoniada
-OWOCE jablko jabłko jablka jabłka gruszka gruszki sliwka śliwka wisnia wiśnia truskawka malina banan kiwi pomaranc cytryna arbuz
-WARZYWA ziemniak kartofle marchew pietruszka seler por cebula czosnek burak brokul kalafior kapusta salata pomidor ogorek papryka
-MIESO kurczak indyk kaczka wieprzowina schab karkowka boczek szynka kielbasa kiełbasa parowka kabanos salami filet wedlina losos ryba
-NABIAL mleko smietana śmietana maslo masło ser serek twarog twaróg mozzarella parmezan gouda jogurt kefir maslanka jajko jaja jajo
-PIECZYWO chleb bulka bułka bagietka toast tost tortilla wrap croissant rogal ciasto muffin herbatniki paluszki
-SLODYCZE czekolada batonik baton snickers mars twix milka wedel wawel cukierek zelki żelki lizak lody budyn galaretka chips chrupki popcorn
-CHEMIA szampon mydlo mydło prysznic pasta zebow szczoteczka dezodorant perfumy krem proszek plyn prania recznik papierowy

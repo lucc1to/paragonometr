@@ -1,1 +1,0 @@
-/usr/bin/c++ -rdynamic CMakeFiles/paragonometr.dir/src/main.o CMakeFiles/paragonometr.dir/src/Categorizer.o CMakeFiles/paragonometr.dir/src/OcrScanner.o -o paragonometr  -ltesseract -larchive -lcurl -llept 

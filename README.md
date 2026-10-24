@@ -1,24 +1,50 @@
-# Paragonometr 
+# Paragonometr 🧾
 
-Aplikacja konsolowa w C++ służąca do zarządzania wydatkami i analizy zakupów. Program pozwala na wprowadzanie produktów dwoma sposobami: ręcznie poprzez konsolę lub automatycznie, skanując fizyczny paragon ze zdjęcia za pomocą silnika **Tesseract OCR**.
+A C++17 command-line tool that turns shop receipts into a spending breakdown. Enter items by hand or point it at a photo of a receipt — it reads the text with **Tesseract OCR**, assigns each product to a category and prints how much you spent on what.
 
-## Funkcje
-* **Automatyczna kategoryzacja**: Na podstawie pliku bazowego `keywords.txt` aplikacja przypisuje produkty do odpowiednich kategorii (np. Nabiał, Owoce, Alkohole).
-* **Obsługa OCR**: Skanowanie obrazów (JPG/PNG) i automatyczne wyciąganie nazw produktów oraz cen.
-* **Czyszczenie danych**: Odporność na błędy odczytu OCR (usuwanie zbędnych znaków, zamiana przecinków na kropki, ignorowanie stawek podatkuw).
-* **Podsumowanie**: Generowanie przejrzystego raportu końcowego z procentowym i kwotowym udziałem każdej kategorii w całkowitych wydatkach.
+![Example receipt](paragon1.png)
 
-## Wymagania systemowe
-* Kompilator C++17
-* CMake (w wersji min. 3.10)
-* Bibliotekę **Tesseract OCR** wraz z pakietem języka polskiego (`pol.traineddata`)
-* Bibliotekę **Leptonica**
+## Features
 
-## Budowanie projektu
+- **Two input modes** – manual entry (name, price, quantity) or OCR from a JPG/PNG receipt photo
+- **Automatic categorisation** – products are matched against keyword lists in `keywords.txt` (drinks, fruit, vegetables, meat, dairy, bread, sweets, household…)
+- **OCR clean-up** – strips noise characters, converts `,` → `.` in prices, skips VAT/tax lines
+- **Summary report** – total spend, item count, and each category's share in PLN and %
 
-W katalogu głównym projektu wykonaj te komendy:
+## Tech stack
+
+C++17 · CMake · Tesseract OCR (Polish language pack) · Leptonica
+
+## Build & run (Ubuntu/Debian)
+
 ```bash
-mkdir build
-cd build
-cmake ..
-make
+sudo apt install build-essential cmake pkg-config libtesseract-dev tesseract-ocr-pol libleptonica-dev
+
+git clone https://github.com/lucc1to/Projekt-Paragonometr.git
+cd Projekt-Paragonometr
+cmake -S . -B build
+cmake --build build
+./build/paragonometr          # ./build/paragonometr --help for options
+```
+
+Pick `2` and pass `paragon1.png` to try the OCR mode on the sample receipt.
+
+## Project structure
+
+```
+src/
+├── main.cpp          # CLI, input modes, OCR line parsing, report
+├── Categorizer.*     # keyword-based product categorisation
+├── Category.h        # category enum and names
+└── OcrScanner.*      # Tesseract wrapper
+keywords.txt          # category keyword database (editable)
+```
+
+## Roadmap
+
+- [ ] Export the report to CSV
+- [ ] Better price/name parsing for multi-line receipt items
+- [ ] Unit tests for the categoriser and parser
+
+---
+Built as a university project (AGH, Computer Science & Intelligent Systems).

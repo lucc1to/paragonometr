@@ -1,0 +1,11 @@
+# Build output – never commit
+build/
+cmake-build-*/
+*.o
+*.out
+*.exe
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
