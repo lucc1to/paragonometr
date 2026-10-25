@@ -1,6 +1,6 @@
 # Paragonometr 🧾
 
-A C++17 command-line tool that turns shop receipts into a spending breakdown. Enter items by hand or point it at a photo of a receipt — it reads the text with **Tesseract OCR**, assigns each product to a category and prints how much you spent on what.
+A C++17 command-line tool that turns shop receipts into a spending breakdown. Enter items by hand or point it at a photo of a receipt — it reads the text with **Tesseract OCR**, assigns each product to a category and prints how much you spent on what..
 
 ![Example receipt](paragon1.png)
 
